@@ -26,7 +26,7 @@
     "@toycode/markdown-it-class": "^1.2.4",
     "classnames": "^2.3.1",
     "eleventy-plugin-footnotes": "^0.11.0",
-    "esbuild": "^0.14.37",
+    "esbuild": "^0.28.1",
     "feather-icons": "^4.28.0",
     "local-iframe": "^2.2.1",
     "markdown-it": "^14.1.0",
